@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="310" viewBox="0 0 840 310" fill="none" role="img">
+<title>CIK. Digital enthusiast in Shanghai. “I only wish to walk with composure and not waste time.”</title>
+
+<defs>
+  <pattern id="hex" width="36" height="31.177" patternUnits="userSpaceOnUse">
+  <path d="M18.0 0 36 10.392v10.392L18.0 31.177 0 20.785V10.392Z"
+    stroke="#FF4D2E" stroke-opacity="0.08" stroke-width=".85"/>
+</pattern>
+  <linearGradient id="title">
+    <stop stop-color="#FF3B1D"/><stop offset=".55" stop-color="#FF6B35"/><stop offset="1" stop-color="#FFB347"/>
+  </linearGradient>
+  <linearGradient id="bar" x2="0" y2="1">
+    <stop stop-color="#FF3B1D"/><stop offset="1" stop-color="#FFB347"/>
+  </linearGradient>
+  <radialGradient id="ambient" cy=".35" r=".55">
+    <stop stop-color="#FF4D2E" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#FF4D2E" stop-opacity="0"/>
+  </radialGradient>
+  <clipPath id="case"><rect x="1" y="1" width="838" height="308" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#case)">
+  <path d="M0 0h840v310H0z" fill="#0B0E14"/>
+  <path d="M0 0h840v310H0z" fill="url(#hex)"/>
+  <path d="M0 0h840v310H0z" fill="url(#ambient)"/>
+</g>
+<rect x="1" y="1" width="838" height="308" rx="10" stroke="#262C36"/>
+<g stroke="#FF4D2E" stroke-width="2">
+  <path d="M16 32V16h16M808 16h16v16M16 278v16h16m776 0h16v-16"/>
+</g>
+<text x="38" y="37" fill="#8B949E" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="12" font-weight="400" letter-spacing="1.8" text-anchor="start">MAGI SYSTEM // PROFILE_UNIT_01</text>
+<circle cx="654" cy="33" r="4" fill="#FF4D2E">
+  <animate attributeName="opacity" values="1;.25;1" dur="2.2s" repeatCount="indefinite"/>
+</circle>
+<text x="666" y="37" fill="#FFB347" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="12" font-weight="400" letter-spacing="1.2" text-anchor="start">SYNC 100.0% · ACTIVE</text>
+<path d="M36 50h768" stroke="#21262D"/>
+<text x="420" y="92" fill="#8B949E" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="13" font-weight="400" letter-spacing="5" text-anchor="middle">HELLO, I&#x27;M</text>
+<text x="420" y="144" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="48"
+  font-weight="800" letter-spacing="6" fill="url(#title)">CIK</text>
+<text x="420" y="168" fill="#8B949E" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="12" font-weight="400" letter-spacing="3" text-anchor="middle">[ ID: CIKHEO // DIGITAL ENTHUSIAST ]</text>
+<rect x="105" y="192" width="630" height="84" rx="6" fill="#12161F" stroke="#30363D"/>
+<rect x="105" y="192" width="4" height="84" rx="2" fill="url(#bar)"/>
+<text x="716" y="211" fill="#FF4D2E" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="12" font-weight="400" letter-spacing="1.2" text-anchor="end">NERV // ARCHIVE</text>
+<text x="132" y="232" fill="#E6EDF3" font-family="Georgia, Times New Roman, serif" font-size="16"
+  font-style="italic" letter-spacing=".5">“I only wish to walk with composure and not waste time.”</text>
+<text x="716" y="260" fill="#FFB347" font-family="Consolas, JetBrains Mono, Courier New, monospace" font-size="12" font-weight="400" letter-spacing="1.2" text-anchor="end">— SHANGHAI // TERMINAL 01</text>
+
+</svg>
